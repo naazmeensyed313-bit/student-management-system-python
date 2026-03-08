@@ -25,7 +25,7 @@ It allows users to manage student records such as adding, updating, searching, a
 2. Open terminal in the project folder.
 3. Run the program using:
 
-python student_management.py
+python StudentManagement.py
 
 ## Example Menu
 
